@@ -37,9 +37,7 @@ save_to_database(records)
 The script saves the raw, uncleaned records permanently into the company database. This violates the principle of data minimization. We shouldn't store sensitive personal data forever, and we definitely need to clean/anonymize it before putting it in permanent storage.
 
 ```python
-# Clean the sensitive data FIRST
 cleaned_records = clean_pii_data(records)
 
-# Only save the anonymized data permanently
 save_to_database(cleaned_records)
 ```
